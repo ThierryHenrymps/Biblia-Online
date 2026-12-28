@@ -10,6 +10,7 @@ import { StatusBar } from 'expo-status-bar';
 import * as SystemUI from 'expo-system-ui';
 import { useEffect } from 'react';
 
+import { OpeningScreen } from '@/components/ui/opening-screen';
 import { colors } from '@/constants/theme';
 import { FavoritesProvider } from '@/hooks/use-favorites';
 
@@ -42,6 +43,7 @@ export default function RootLayout() {
           contentStyle: { backgroundColor: colors.beige },
         }}
       />
+      <OpeningScreen />
     </FavoritesProvider>
   );
 }
