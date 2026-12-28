@@ -1,65 +1,31 @@
-/**
- * Below are the colors that are used in the app. The colors are defined in the light and dark mode.
- * There are many other ways to style your app. For example, [Nativewind](https://www.nativewind.dev/), [Tamagui](https://tamagui.dev/), [unistyles](https://unistyl.es/), etc.
- */
-
-import '@/global.css';
-
-import { Platform } from 'react-native';
-
-export const Colors = {
-  light: {
-    text: '#000000',
-    background: '#ffffff',
-    backgroundElement: '#F0F0F3',
-    backgroundSelected: '#E0E1E6',
-    textSecondary: '#60646C',
-  },
-  dark: {
-    text: '#ffffff',
-    background: '#000000',
-    backgroundElement: '#212225',
-    backgroundSelected: '#2E3135',
-    textSecondary: '#B0B4BA',
-  },
+/** Cores, fontes e medidas do app. Mude aqui para mudar em todas as telas. */
+export const colors = {
+  darkBrown: '#542A16',
+  brown: '#713B20',
+  caramel: '#B77B4B',
+  beige: '#EBC6A3',
+  cream: '#FFF0DF',
+  warmWhite: '#FFF8F0',
+  /** Texto secundário: escuro o bastante para ler bem sobre o creme. */
+  textSoft: '#6B4430',
 } as const;
 
-export type ThemeColor = keyof typeof Colors.light & keyof typeof Colors.dark;
-
-export const Fonts = Platform.select({
-  ios: {
-    /** iOS `UIFontDescriptorSystemDesignDefault` */
-    sans: 'system-ui',
-    /** iOS `UIFontDescriptorSystemDesignSerif` */
-    serif: 'ui-serif',
-    /** iOS `UIFontDescriptorSystemDesignRounded` */
-    rounded: 'ui-rounded',
-    /** iOS `UIFontDescriptorSystemDesignMonospaced` */
-    mono: 'ui-monospace',
-  },
-  default: {
-    sans: 'normal',
-    serif: 'serif',
-    rounded: 'normal',
-    mono: 'monospace',
-  },
-  web: {
-    sans: 'var(--font-display)',
-    serif: 'var(--font-serif)',
-    rounded: 'var(--font-rounded)',
-    mono: 'var(--font-mono)',
-  },
-});
-
-export const Spacing = {
-  half: 2,
-  one: 4,
-  two: 8,
-  three: 16,
-  four: 24,
-  five: 32,
-  six: 64,
+export const gradients = {
+  page: ['#E7BA92', '#F7DCC0', '#F0C9A3'],
+  card: ['#FFF3E6', '#FBE3CC'],
 } as const;
 
-export const BottomTabInset = Platform.select({ ios: 50, android: 80 }) ?? 0;
-export const MaxContentWidth = 800;
+export const fonts = {
+  regular: 'NunitoSans_400Regular',
+  italic: 'NunitoSans_400Regular_Italic',
+  semiBold: 'NunitoSans_600SemiBold',
+  bold: 'NunitoSans_700Bold',
+  extraBold: 'NunitoSans_800ExtraBold',
+} as const;
+
+export const radius = { sm: 16, md: 22, lg: 28, pill: 999 } as const;
+
+export const shadows = {
+  soft: '0px 4px 14px rgba(84, 42, 22, 0.12)',
+  medium: '0px 6px 18px rgba(84, 42, 22, 0.20)',
+} as const;
