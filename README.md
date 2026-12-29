@@ -18,5 +18,6 @@ Aperte `a` para abrir no emulador Android ou leia o QR code com o Expo Go no cel
 - `src/components/ui/`: componentes usados em várias telas
 - `src/constants/`: cores, fontes, livros e itens do menu
 - `src/hooks/`: medidas responsivas, data de hoje e favoritos
-- `src/services/`: mensagens, busca e gravação dos favoritos
+- `src/services/`: texto da Bíblia, mensagens, busca, favoritos e última leitura
+- `src/data/biblia/`: Bíblia Livre, um arquivo por livro (gerado por `scripts/gerar-biblia.mjs`)
 - `assets/images/`: foto principal e ícones

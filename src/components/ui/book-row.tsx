@@ -1,16 +1,22 @@
-import { StyleSheet, Text, View } from 'react-native';
+import { useRouter } from 'expo-router';
+import { StyleSheet, Text } from 'react-native';
 
+import { PressableScale } from '@/components/ui/pressable-scale';
 import { colors, fonts, radius } from '@/constants/theme';
 import type { Book } from '@/types/bible';
 
 export function BookRow({ book }: { book: Book }) {
+  const router = useRouter();
+
   return (
-    <View style={styles.row}>
+    <PressableScale
+      style={styles.row}
+      onPress={() => router.push({ pathname: '/livro/[book]', params: { book: book.id } })}>
       <Text style={styles.name}>{book.name}</Text>
       <Text style={styles.chapters}>
         {book.chapters} {book.chapters === 1 ? 'capítulo' : 'capítulos'}
       </Text>
-    </View>
+    </PressableScale>
   );
 }
 

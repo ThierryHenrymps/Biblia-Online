@@ -1,6 +1,7 @@
 import { SectionList, StyleSheet, Text } from 'react-native';
 import { useSafeAreaInsets } from 'react-native-safe-area-context';
 
+import { BibleCredit } from '@/components/ui/bible-credit';
 import { BookRow } from '@/components/ui/book-row';
 import { Screen } from '@/components/ui/screen';
 import { BOOKS } from '@/constants/books';
@@ -23,6 +24,7 @@ export default function BibleScreen() {
         renderSectionHeader={({ section }) => (
           <Text style={styles.section} accessibilityRole="header">{section.title}</Text>
         )}
+        ListFooterComponent={BibleCredit}
         stickySectionHeadersEnabled={false}
         showsVerticalScrollIndicator={false}
         contentContainerStyle={{ gap: 8, paddingBottom: insets.bottom + 24 }}

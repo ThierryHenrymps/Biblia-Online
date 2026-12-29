@@ -4,6 +4,7 @@ import { ScrollView, StyleSheet, View } from 'react-native';
 import Animated, { FadeInDown } from 'react-native-reanimated';
 import { useSafeAreaInsets } from 'react-native-safe-area-context';
 
+import { ContinueCard } from '@/components/home/continue-card';
 import { DailyMessageCard } from '@/components/home/daily-message-card';
 import { FeatureGrid } from '@/components/home/feature-grid';
 import { HERO_OVERLAP, HeroSection } from '@/components/home/hero-section';
@@ -40,6 +41,7 @@ export default function HomeScreen() {
               onReadMore={() => router.push('/mensagens')}
             />
           </Animated.View>
+          <ContinueCard />
           <FeatureGrid />
         </View>
         <View style={styles.footer}>

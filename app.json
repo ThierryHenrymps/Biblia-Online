@@ -2,7 +2,7 @@
   "expo": {
     "name": "Bíblia Online",
     "slug": "biblia-online",
-    "version": "1.0.0",
+    "version": "1.1.0",
     "orientation": "portrait",
     "icon": "./assets/images/icon.png",
     "scheme": "bibliaonline",
@@ -17,7 +17,8 @@
         "monochromeImage": "./assets/images/android-icon-monochrome.png"
       },
       "predictiveBackGestureEnabled": false,
-      "package": "com.henry.bibliaonline"
+      "package": "com.henry.bibliaonline",
+      "versionCode": 2
     },
     "web": {
       "output": "single",
